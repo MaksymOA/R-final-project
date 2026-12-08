@@ -12,6 +12,7 @@
 | Стійкість | П’ять змін і N | `robustness.csv` |
 | Плацебо | 1 000, 5,7%, 7,65 | `placebo.csv`, `placebo_runs.csv` |
 | Прогноз | N, RMSE, MAE, 5 folds | `cv_summary.csv`, `cv_predictions.csv`, `cv_groups.csv` |
+| EPA 2024 | 78–230 к.с., 288 і 128 записів, RMSE 4,11 → 3,82 і 2,55 → 2,79 | `epa_support.csv`, `epa_sample.csv`, `epa_cv_comparison.csv`. Криві — `epa_curves.csv`. Оцінки з масою та ДІ — `epa_cv_metrics.csv`, `epa_curvature.csv` |
 | Періоди | Два періоди, N, оцінки та ДІ | `heterogeneity.csv`, `era_support.csv` |
 
 Таблиці без зазначення каталогу знаходяться в `outputs/tables/`. HTML завантажує CSV при збиранні. У готовому файлі вже вбудовано результати та JavaScript графіків.

@@ -194,4 +194,5 @@ plot_file("robustness", ggplot(robust, aes(estimate, reorder(check, -seq_along(c
 plot_file("placebo", ggplot(noise_stats, aes(abs(t))) + geom_histogram(binwidth = .2, fill = "#a9a6b0", color = "white") +
   geom_vline(xintercept = placebo$curvature_abs_t, color = "#ae422e", linewidth = 1.2) +
   labs(x = "|t| випадкової ознаки (червона лінія — квадрат потужності)", y = "Симуляцій"))
+source("analysis_epa.R", local = TRUE, encoding = "UTF-8")
 writeLines(capture.output(sessionInfo()), "outputs/session_info.txt")

@@ -1,0 +1,411 @@
+row_id,make,carline,model_type,fuel,mpg,horsepower,test_weight,group,weight1000,in_shared_range
+30,Acura,INTEGRA,541,Gasoline (Premium Unleaded Recommended),30,200,3500,acura integra,3.5,TRUE
+31,Acura,INTEGRA,544,Gasoline (Premium Unleaded Recommended),21,320,3500,acura integra,3.5,FALSE
+32,Acura,INTEGRA A-SPEC,542,Gasoline (Premium Unleaded Recommended),29,200,3500,acura integra,3.5,TRUE
+33,Acura,INTEGRA A-SPEC,543,Gasoline (Premium Unleaded Recommended),26,200,3500,acura integra,3.5,TRUE
+34,Acura,TLX AWD A-SPEC,463,Gasoline (Premium Unleaded Recommended),21,272,4000,acura tlx,4,FALSE
+35,Acura,TLX FWD,462,Gasoline (Premium Unleaded Recommended),22,272,4000,acura tlx,4,FALSE
+36,Acura,TLX Type-S,466,Gasoline (Premium Unleaded Recommended),19,355,4500,acura tlx,4.5,FALSE
+37,Honda,ACCORD,101,Gasoline (Regular Unleaded Recommended),29,192,3500,honda accord,3.5,TRUE
+44,Honda,CIVIC 4Dr,1,Gasoline (Regular Unleaded Recommended),33,180,3000,honda civic,3,TRUE
+45,Honda,CIVIC 4Dr,2,Gasoline (Regular Unleaded Recommended),31,180,3500,honda civic,3.5,TRUE
+46,Honda,CIVIC 4Dr,4,Gasoline (Premium Unleaded Recommended),27,200,3000,honda civic,3,TRUE
+47,Honda,CIVIC 4Dr,11,Gasoline (Regular Unleaded Recommended),31,158,3000,honda civic,3,TRUE
+48,Honda,CIVIC 4Dr,12,Gasoline (Regular Unleaded Recommended),30,158,3000,honda civic,3,TRUE
+49,Honda,CIVIC 5Dr,21,Gasoline (Regular Unleaded Recommended),31,180,3500,honda civic,3.5,TRUE
+50,Honda,CIVIC 5Dr,22,Gasoline (Regular Unleaded Recommended),30,180,3500,honda civic,3.5,TRUE
+51,Honda,CIVIC 5Dr,23,Gasoline (Regular Unleaded Recommended),28,180,3500,honda civic,3.5,TRUE
+52,Honda,CIVIC 5Dr,31,Gasoline (Regular Unleaded Recommended),30,158,3000,honda civic,3,TRUE
+53,Honda,CIVIC 5Dr,32,Gasoline (Regular Unleaded Recommended),29,158,3000,honda civic,3,TRUE
+54,Honda,CIVIC 5Dr,33,Gasoline (Regular Unleaded Recommended),26,158,3000,honda civic,3,TRUE
+55,Honda,CIVIC 5Dr,41,Gasoline (Premium Unleaded Recommended),22,315,3500,honda civic,3.5,FALSE
+56,Honda,CR-V FWD,202,Gasoline (Regular Unleaded Recommended),28,190,3500,honda cr-v,3.5,TRUE
+57,Honda,CR-V FWD,202,Gasoline (Regular Unleaded Recommended),28,190,4000,honda cr-v,4,TRUE
+60,Honda,HR-V AWD,321,Gasoline (Regular Unleaded Recommended),25,158,3500,honda hr-v,3.5,TRUE
+61,Honda,HR-V FWD,323,Gasoline (Regular Unleaded Recommended),26,158,3500,honda hr-v,3.5,TRUE
+64,AM,DB12 V8,3,Gasoline (Premium Unleaded Recommended),15,680,4500,am db12,4.5,FALSE
+65,AM,Valour,5,Gasoline (Premium Unleaded Recommended),12,715,4000,am valour,4,FALSE
+116,BMW,228i Gran Coupe,211,Gasoline (Premium Unleaded Recommended),24,228,3500,bmw 228i,3.5,TRUE
+117,BMW,228i xDrive Gran Coupe,210,Gasoline (Premium Unleaded Recommended),23,228,4000,bmw 228i,4,TRUE
+118,BMW,230i Coupe,200,Gasoline (Premium Unleaded Recommended),26,255,3500,bmw 230i,3.5,FALSE
+119,BMW,230i xDrive Coupe,201,Gasoline (Premium Unleaded Recommended),25,255,4000,bmw 230i,4,FALSE
+124,BMW,330i Sedan,300,Gasoline (Premium Unleaded Recommended),25,255,4000,bmw 330i,4,FALSE
+125,BMW,330i xDrive Sedan,304,Gasoline (Premium Unleaded Recommended),24,255,4000,bmw 330i,4,FALSE
+126,BMW,430i Convertible,404,Gasoline (Premium Unleaded Recommended),25,255,4000,bmw 430i,4,FALSE
+127,BMW,430i Coupe,400,Gasoline (Premium Unleaded Recommended),25,255,4000,bmw 430i,4,FALSE
+128,BMW,430i Gran Coupe,406,Gasoline (Premium Unleaded Recommended),25,255,4000,bmw 430i,4,FALSE
+129,BMW,430i xDrive Convertible,405,Gasoline (Premium Unleaded Recommended),23,255,4000,bmw 430i,4,FALSE
+130,BMW,430i xDrive Coupe,402,Gasoline (Premium Unleaded Recommended),23,255,4000,bmw 430i,4,FALSE
+131,BMW,430i xDrive Gran Coupe,407,Gasoline (Premium Unleaded Recommended),23,255,4000,bmw 430i,4,FALSE
+146,BMW,840i Convertible,804,Gasoline (Premium Unleaded Recommended),21,335,4500,bmw 840i,4.5,FALSE
+147,BMW,840i Coupe,800,Gasoline (Premium Unleaded Recommended),21,335,4000,bmw 840i,4,FALSE
+148,BMW,840i Gran Coupe,808,Gasoline (Premium Unleaded Recommended),21,335,4500,bmw 840i,4.5,FALSE
+149,BMW,840i xDrive Convertible,806,Gasoline (Premium Unleaded Recommended),21,335,4500,bmw 840i,4.5,FALSE
+150,BMW,840i xDrive Coupe,802,Gasoline (Premium Unleaded Recommended),21,335,4000,bmw 840i,4,FALSE
+151,BMW,840i xDrive Gran Coupe,810,Gasoline (Premium Unleaded Recommended),21,335,4500,bmw 840i,4.5,FALSE
+152,BMW,ALPINA B8 Gran Coupe,857,Gasoline (Premium Unleaded Recommended),17,612,5000,bmw alpina,5,FALSE
+197,BMW,M2 Coupe,280,Gasoline (Premium Unleaded Required),16,453,4000,bmw m2,4,FALSE
+198,BMW,M2 Coupe,281,Gasoline (Premium Unleaded Required),16,453,4000,bmw m2,4,FALSE
+199,BMW,M235i xDrive Gran Coupe,212,Gasoline (Premium Unleaded Recommended),24,302,4000,bmw m235i,4,FALSE
+200,BMW,M240i Coupe,236,Gasoline (Premium Unleaded Recommended),22,382,4000,bmw m240i,4,FALSE
+201,BMW,M240i xDrive Coupe,237,Gasoline (Premium Unleaded Recommended),23,382,4000,bmw m240i,4,FALSE
+202,BMW,M3 Competition M xDrive Sedan,392,Gasoline (Premium Unleaded Required),16,503,4000,bmw m3,4,FALSE
+203,BMW,M3 Competition Sedan,391,Gasoline (Premium Unleaded Required),16,503,4000,bmw m3,4,FALSE
+204,BMW,M3 CS Sedan,395,Gasoline (Premium Unleaded Required),15,543,4000,bmw m3,4,FALSE
+205,BMW,M3 Sedan,380,Gasoline (Premium Unleaded Required),16,473,4000,bmw m3,4,FALSE
+210,BMW,M4 Competition Coupe,491,Gasoline (Premium Unleaded Required),16,503,4000,bmw m4,4,FALSE
+211,BMW,M4 Competition M xDrive Coupe,492,Gasoline (Premium Unleaded Required),16,503,4000,bmw m4,4,FALSE
+212,BMW,M4 Coupe,480,Gasoline (Premium Unleaded Required),16,473,4000,bmw m4,4,FALSE
+225,BMW,M4CompetitionMxDriveConvertible,493,Gasoline (Premium Unleaded Required),16,503,4500,bmw m4competitionmxdriveconvertible,4.5,FALSE
+226,BMW,M8 Competition Convertible,862,Gasoline (Premium Unleaded Required),15,617,4500,bmw m8,4.5,FALSE
+227,BMW,M8 Competition Coupe,860,Gasoline (Premium Unleaded Required),15,617,4500,bmw m8,4.5,FALSE
+228,BMW,M8 Competition Gran Coupe,864,Gasoline (Premium Unleaded Required),15,617,4500,bmw m8,4.5,FALSE
+229,BMW,M850i xDrive Convertible,852,Gasoline (Premium Unleaded Recommended),17,523,5000,bmw m850i,5,FALSE
+230,BMW,M850i xDrive Coupe,850,Gasoline (Premium Unleaded Recommended),17,523,4500,bmw m850i,4.5,FALSE
+231,BMW,M850i xDrive Gran Coupe,854,Gasoline (Premium Unleaded Recommended),17,523,5000,bmw m850i,5,FALSE
+232,BMW,X3 sDrive30i,371,Gasoline (Premium Unleaded Recommended),23,248,4500,bmw x3,4.5,FALSE
+233,BMW,Z4 M40i,352,Gasoline (Premium Unleaded Recommended),23,382,4000,bmw z4,4,FALSE
+234,BMW,Z4 sDrive30i,350,Gasoline (Premium Unleaded Recommended),25,255,3500,bmw z4,3.5,FALSE
+235,Mini,COOPER CONVERTIBLE,36,Gasoline (Premium Unleaded Recommended),29,134,3000,mini cooper,3,TRUE
+236,Mini,COOPER CONVERTIBLE,37,Gasoline (Premium Unleaded Recommended),27,134,3000,mini cooper,3,TRUE
+237,Mini,COOPER COUNTRYMAN,38,Gasoline (Premium Unleaded Recommended),26,134,3500,mini cooper,3.5,TRUE
+238,Mini,COOPER COUNTRYMAN ALL4,48,Gasoline (Premium Unleaded Recommended),23,134,4000,mini cooper,4,TRUE
+239,Mini,COOPER HARDTOP 2 DOOR,32,Gasoline (Premium Unleaded Recommended),29,134,3000,mini cooper,3,TRUE
+240,Mini,COOPER HARDTOP 2 DOOR,33,Gasoline (Premium Unleaded Recommended),27,134,3000,mini cooper,3,TRUE
+241,Mini,COOPER HARDTOP 4 DOOR,34,Gasoline (Premium Unleaded Recommended),29,134,3000,mini cooper,3,TRUE
+242,Mini,COOPER HARDTOP 4 DOOR,35,Gasoline (Premium Unleaded Recommended),27,134,3000,mini cooper,3,TRUE
+243,Mini,COOPER S CLUBMAN,50,Gasoline (Premium Unleaded Recommended),25,189,3500,mini cooper,3.5,TRUE
+244,Mini,COOPER S CLUBMAN ALL4,70,Gasoline (Premium Unleaded Recommended),23,189,4000,mini cooper,4,TRUE
+245,Mini,COOPER S CONVERTIBLE,58,Gasoline (Premium Unleaded Recommended),27,189,3500,mini cooper,3.5,TRUE
+246,Mini,COOPER S CONVERTIBLE,59,Gasoline (Premium Unleaded Recommended),23,189,3500,mini cooper,3.5,TRUE
+247,Mini,COOPER S COUNTRYMAN,60,Gasoline (Premium Unleaded Recommended),24,189,4000,mini cooper,4,TRUE
+248,Mini,COOPER S COUNTRYMAN ALL4,62,Gasoline (Premium Unleaded Recommended),23,189,4000,mini cooper,4,TRUE
+249,Mini,COOPER S HARDTOP 2 DOOR,54,Gasoline (Premium Unleaded Recommended),28,189,3000,mini cooper,3,TRUE
+250,Mini,COOPER S HARDTOP 2 DOOR,55,Gasoline (Premium Unleaded Recommended),23,189,3000,mini cooper,3,TRUE
+251,Mini,COOPER S HARDTOP 4 DOOR,56,Gasoline (Premium Unleaded Recommended),28,189,3000,mini cooper,3,TRUE
+252,Mini,COOPER S HARDTOP 4 DOOR,57,Gasoline (Premium Unleaded Recommended),23,189,3000,mini cooper,3,TRUE
+255,Mini,JCW COUNTRYMAN ALL4,86,Gasoline (Premium Unleaded Recommended),24,302,4000,mini jcw,4,FALSE
+256,Mini,JOHN COOPER WORKS CLUBMAN ALL4,80,Gasoline (Premium Unleaded Recommended),23,302,4000,mini john,4,FALSE
+257,Mini,JOHN COOPER WORKS CONVERTIBLE,82,Gasoline (Premium Unleaded Recommended),25,228,3500,mini john,3.5,TRUE
+258,Mini,JOHN COOPER WORKS HARDTOP 2 DOOR,84,Gasoline (Premium Unleaded Recommended),26,228,3000,mini john,3,TRUE
+259,Mini,JOHN COOPER WORKS HARDTOP 2 DOOR,85,Gasoline (Premium Unleaded Recommended),22,228,3000,mini john,3,TRUE
+262,Rolls-Royce,Cullinan,10,Gasoline (Premium Unleaded Recommended),12,563,6500,rolls-royce cullinan,6.5,FALSE
+263,Rolls-Royce,Cullinan Black Badge,11,Gasoline (Premium Unleaded Recommended),12,591,6500,rolls-royce cullinan,6.5,FALSE
+264,Rolls-Royce,Ghost,14,Gasoline (Premium Unleaded Recommended),12,563,6000,rolls-royce ghost,6,FALSE
+265,Rolls-Royce,Ghost Black Badge,16,Gasoline (Premium Unleaded Recommended),12,591,6000,rolls-royce ghost,6,FALSE
+266,Rolls-Royce,Ghost Extended,15,Gasoline (Premium Unleaded Recommended),12,563,6000,rolls-royce ghost,6,FALSE
+267,Rolls-Royce,Phantom,12,Gasoline (Premium Unleaded Recommended),12,563,6500,rolls-royce phantom,6.5,FALSE
+268,Rolls-Royce,Phantom Extended,13,Gasoline (Premium Unleaded Recommended),12,563,6500,rolls-royce phantom,6.5,FALSE
+347,ALFA ROMEO,Giulia,400,Gasoline (Premium Unleaded Recommended),24,280,4000,alfa romeo giulia,4,FALSE
+348,ALFA ROMEO,Giulia,401,Gasoline (Premium Unleaded Recommended),17,505,4000,alfa romeo giulia,4,FALSE
+349,ALFA ROMEO,Giulia AWD,402,Gasoline (Premium Unleaded Recommended),23,280,4000,alfa romeo giulia,4,FALSE
+350,ALFA ROMEO,Stelvio,403,Gasoline (Premium Unleaded Recommended),22,280,4000,alfa romeo stelvio,4,FALSE
+373,MASERATI,Ghibli Modena AWD,35,Gasoline (Premium Unleaded Required),17,424,5000,maserati ghibli,5,FALSE
+374,MASERATI,Ghibli Trofeo,32,Gasoline (Premium Unleaded Required),13,572,5000,maserati ghibli,5,FALSE
+375,MASERATI,Ghibli Trofeo,32,Gasoline (Premium Unleaded Required),13,572,5000,maserati ghibli,5,FALSE
+378,MASERATI,Grancabrio Trofeo,73,Gasoline (Premium Unleaded Required),17,542,4500,maserati grancabrio,4.5,FALSE
+381,MASERATI,Granturismo Modena,71,Gasoline (Premium Unleaded Required),18,483,4000,maserati granturismo,4,FALSE
+382,MASERATI,Granturismo Trofeo,70,Gasoline (Premium Unleaded Required),18,542,4000,maserati granturismo,4,FALSE
+383,MASERATI,MC20,50,Gasoline (Premium Unleaded Required),15,621,4000,maserati mc20,4,FALSE
+384,MASERATI,MC20 Spyder,51,Gasoline (Premium Unleaded Required),15,621,4000,maserati mc20,4,FALSE
+385,MASERATI,Quattroporte Modena AWD,33,Gasoline (Premium Unleaded Required),17,424,5000,maserati quattroporte,5,FALSE
+390,Ferrari,812 Competizione,162,Gasoline (Premium Unleaded Required),12,814,4000,ferrari 812,4,FALSE
+391,Ferrari,812 Competizione A,163,Gasoline (Premium Unleaded Required),12,814,4000,ferrari 812,4,FALSE
+396,Ferrari,Ferrari Daytona SP3,251,Gasoline (Premium Unleaded Required),12,823,4000,ferrari ferrari,4,FALSE
+397,Ferrari,Purosangue,175,Gasoline (Premium Unleaded Required),11,709,5000,ferrari purosangue,5,FALSE
+398,Ferrari,Roma,169,Gasoline (Premium Unleaded Required),17,612,4000,ferrari roma,4,FALSE
+399,Ferrari,Roma Spider,174,Gasoline (Premium Unleaded Required),17,612,4000,ferrari roma,4,FALSE
+501,Ford,ESCAPE FWD,65,Gasoline (Regular Unleaded Recommended),27,170,3500,ford escape,3.5,TRUE
+506,Ford,MUSTANG,1,Gasoline (Regular Unleaded Recommended),15,480,4000,ford mustang,4,FALSE
+507,Ford,MUSTANG,1,Gasoline (Regular Unleaded Recommended),15,480,4500,ford mustang,4.5,FALSE
+508,Ford,MUSTANG,3,Gasoline (Regular Unleaded Recommended),16,480,4000,ford mustang,4,FALSE
+509,Ford,MUSTANG,3,Gasoline (Regular Unleaded Recommended),16,480,4500,ford mustang,4.5,FALSE
+510,Ford,MUSTANG,9,Gasoline (Regular Unleaded Recommended),22,300,4000,ford mustang,4,FALSE
+511,Ford,MUSTANG,112,Gasoline (Regular Unleaded Recommended),14,480,4000,ford mustang,4,FALSE
+512,Ford,MUSTANG,112,Gasoline (Regular Unleaded Recommended),14,480,4500,ford mustang,4.5,FALSE
+513,Ford,MUSTANG,113,Gasoline (Regular Unleaded Recommended),15,480,4000,ford mustang,4,FALSE
+514,Ford,MUSTANG,113,Gasoline (Regular Unleaded Recommended),15,480,4500,ford mustang,4.5,FALSE
+515,Ford,MUSTANG DARK HORSE,132,Gasoline (Regular Unleaded Recommended),14,486,4000,ford mustang,4,FALSE
+516,Ford,MUSTANG DARK HORSE,133,Gasoline (Regular Unleaded Recommended),14,486,4000,ford mustang,4,FALSE
+529,Ford,MUSTANG PERFORMANCE PACK,8,Gasoline (Regular Unleaded Recommended),21,300,4000,ford mustang,4,FALSE
+532,Lincoln,CORSAIR FWD,117,Gasoline (Regular Unleaded Recommended),22,250,4000,lincoln corsair,4,FALSE
+709,Buick,ENCORE GX FWD,141,Gasoline (Regular Unleaded Recommended),30,137,3500,buick encore,3.5,TRUE
+710,Buick,ENCORE GX FWD,147,Gasoline (Regular Unleaded Recommended),29,155,3500,buick encore,3.5,TRUE
+711,Buick,ENVISTA,192,Gasoline (Regular Unleaded Recommended),28,137,3500,buick envista,3.5,TRUE
+712,Cadillac,CT4,174,Gasoline (Premium Unleaded Required),21,310,4000,cadillac ct4,4,FALSE
+713,Cadillac,CT4,198,Gasoline (Premium Unleaded Required),22,237,3500,cadillac ct4,3.5,FALSE
+714,Cadillac,CT4 AWD,199,Gasoline (Premium Unleaded Required),21,237,4000,cadillac ct4,4,FALSE
+715,Cadillac,CT4 AWD,225,Gasoline (Premium Unleaded Required),21,310,4000,cadillac ct4,4,FALSE
+716,Cadillac,CT4 V,200,Gasoline (Premium Unleaded Required),16,472,4000,cadillac ct4,4,FALSE
+717,Cadillac,CT4 V,201,Gasoline (Premium Unleaded Required),15,472,4000,cadillac ct4,4,FALSE
+718,Cadillac,CT4 V,228,Gasoline (Premium Unleaded Required),20,325,4000,cadillac ct4,4,FALSE
+719,Cadillac,CT4 V AWD,227,Gasoline (Premium Unleaded Required),20,325,4000,cadillac ct4,4,FALSE
+720,Cadillac,CT5,151,Gasoline (Premium Unleaded Required),19,335,4000,cadillac ct5,4,FALSE
+721,Cadillac,CT5,189,Gasoline (Premium Unleaded Required),23,237,4000,cadillac ct5,4,FALSE
+722,Cadillac,CT5 AWD,149,Gasoline (Premium Unleaded Required),18,335,4500,cadillac ct5,4.5,FALSE
+723,Cadillac,CT5 AWD,190,Gasoline (Premium Unleaded Required),22,237,4000,cadillac ct5,4,FALSE
+724,Cadillac,CT5 V,152,Gasoline (Premium Unleaded Required),18,335,4000,cadillac ct5,4,FALSE
+725,Cadillac,CT5 V,170,Gasoline (Premium Unleaded Required),13,668,4500,cadillac ct5,4.5,FALSE
+726,Cadillac,CT5 V,205,Gasoline (Premium Unleaded Required),13,668,4500,cadillac ct5,4.5,FALSE
+727,Cadillac,CT5 V AWD,150,Gasoline (Premium Unleaded Required),18,335,4500,cadillac ct5,4.5,FALSE
+728,Cadillac,XT4 FWD,148,Gasoline (Premium Unleaded Required),24,235,4000,cadillac xt4,4,FALSE
+731,Chevrolet,CAMARO,162,Gasoline (Regular Unleaded Recommended),16,335,3500,chevrolet camaro,3.5,FALSE
+732,Chevrolet,CAMARO,162,Gasoline (Regular Unleaded Recommended),16,335,4000,chevrolet camaro,4,FALSE
+733,Chevrolet,CAMARO,166,Gasoline (Premium Unleaded Required),13,650,4000,chevrolet camaro,4,FALSE
+734,Chevrolet,CAMARO,166,Gasoline (Premium Unleaded Required),13,650,4500,chevrolet camaro,4.5,FALSE
+735,Chevrolet,CAMARO,169,Gasoline (Premium Unleaded Required),14,650,4000,chevrolet camaro,4,FALSE
+736,Chevrolet,CAMARO,169,Gasoline (Premium Unleaded Required),14,650,4500,chevrolet camaro,4.5,FALSE
+737,Chevrolet,CAMARO,231,Gasoline (Premium Unleaded Required),16,455,4000,chevrolet camaro,4,FALSE
+738,Chevrolet,CAMARO,232,Gasoline (Premium Unleaded Required),16,455,4000,chevrolet camaro,4,FALSE
+739,Chevrolet,CAMARO,235,Gasoline (Regular Unleaded Recommended),18,335,3500,chevrolet camaro,3.5,FALSE
+740,Chevrolet,CAMARO,235,Gasoline (Regular Unleaded Recommended),18,335,4000,chevrolet camaro,4,FALSE
+741,Chevrolet,CORVETTE,153,Gasoline (Premium Unleaded Required),16,495,4000,chevrolet corvette,4,FALSE
+746,Chevrolet,CORVETTE Z06,223,Gasoline (Premium Unleaded Required),12,670,4000,chevrolet corvette,4,FALSE
+747,Chevrolet,CORVETTE Z06 CARBON AERO,224,Gasoline (Premium Unleaded Required),12,670,4000,chevrolet corvette,4,FALSE
+750,Chevrolet,EQUINOX FWD,138,Gasoline (Regular Unleaded Recommended),26,175,3500,chevrolet equinox,3.5,TRUE
+751,Chevrolet,MALIBU,179,Gasoline (Regular Unleaded Recommended),28,163,3500,chevrolet malibu,3.5,TRUE
+752,Chevrolet,TRAILBLAZER FWD,143,Gasoline (Regular Unleaded Recommended),30,137,3500,chevrolet trailblazer,3.5,TRUE
+753,Chevrolet,TRAILBLAZER FWD,197,Gasoline (Regular Unleaded Recommended),29,155,3500,chevrolet trailblazer,3.5,TRUE
+754,Chevrolet,TRAX,135,Gasoline (Regular Unleaded Recommended),28,137,3000,chevrolet trax,3,TRUE
+755,GMC,TERRAIN FWD,139,Gasoline (Regular Unleaded Recommended),24,175,3500,gmc terrain,3.5,TRUE
+785,GENESIS,G70 AWD,6,Gasoline (Premium Unleaded Recommended),17,368,4000,genesis g70,4,FALSE
+786,GENESIS,G70 AWD,8,Gasoline (Premium Unleaded Recommended),20,300,4000,genesis g70,4,FALSE
+787,GENESIS,G70 RWD,7,Gasoline (Premium Unleaded Recommended),18,368,4000,genesis g70,4,FALSE
+788,GENESIS,G70 RWD,9,Gasoline (Premium Unleaded Recommended),21,300,4000,genesis g70,4,FALSE
+789,GENESIS,G80 AWD,10,Gasoline (Premium Unleaded Recommended),22,300,4500,genesis g80,4.5,FALSE
+790,GENESIS,G80 AWD,12,Gasoline (Premium Unleaded Recommended),17,375,4500,genesis g80,4.5,FALSE
+791,GENESIS,G90 AWD,18,Gasoline (Premium Unleaded Recommended),18,375,5000,genesis g90,5,FALSE
+802,GENESIS,GV70 AWD,15,Gasoline (Premium Unleaded Recommended),19,300,4500,genesis gv70,4.5,FALSE
+803,GENESIS,GV70 AWD,16,Gasoline (Premium Unleaded Recommended),22,300,4500,genesis gv70,4.5,FALSE
+804,GENESIS,GV70 AWD,17,Gasoline (Premium Unleaded Recommended),18,375,4500,genesis gv70,4.5,FALSE
+805,HYUNDAI,Elantra,24,Gasoline (Regular Unleaded Recommended),31,147,3000,hyundai elantra,3,TRUE
+806,HYUNDAI,Elantra,25,Gasoline (Regular Unleaded Recommended),32,147,3000,hyundai elantra,3,TRUE
+807,HYUNDAI,Elantra,26,Gasoline (Regular Unleaded Recommended),28,195,3500,hyundai elantra,3.5,TRUE
+812,HYUNDAI,Elantra N,65,Gasoline (Premium Unleaded Recommended),20,280,3500,hyundai elantra,3.5,FALSE
+813,HYUNDAI,Elantra N,66,Gasoline (Premium Unleaded Recommended),21,280,3500,hyundai elantra,3.5,FALSE
+838,HYUNDAI,Kona FWD,30,Gasoline (Regular Unleaded Recommended),26,190,3500,hyundai kona,3.5,TRUE
+839,HYUNDAI,Kona FWD,32,Gasoline (Regular Unleaded Recommended),28,147,3500,hyundai kona,3.5,TRUE
+840,HYUNDAI,Kona FWD,70,Gasoline (Regular Unleaded Recommended),29,147,3000,hyundai kona,3,TRUE
+841,HYUNDAI,Sonata AWD,38,Gasoline (Regular Unleaded Recommended),25,191,3500,hyundai sonata,3.5,TRUE
+842,HYUNDAI,Sonata FWD,39,Gasoline (Regular Unleaded Recommended),25,191,3500,hyundai sonata,3.5,TRUE
+843,HYUNDAI,Sonata FWD,41,Gasoline (Regular Unleaded Recommended),23,290,4000,hyundai sonata,4,FALSE
+846,HYUNDAI,Tucson FWD,58,Gasoline (Regular Unleaded Recommended),25,188,3500,hyundai tucson,3.5,TRUE
+847,HYUNDAI,Venue,51,Gasoline (Regular Unleaded Recommended),29,121,3000,hyundai venue,3,TRUE
+908,Jaguar,F-TYPE P450 AWD R-Dynamic Conv,181,Gasoline (Premium Unleaded Recommended),16,450,4500,jaguar f-type,4.5,FALSE
+909,Jaguar,F-TYPE P450 AWD R-Dynamic Coupe,180,Gasoline (Premium Unleaded Recommended),16,450,4500,jaguar f-type,4.5,FALSE
+910,Jaguar,F-TYPE P450 RWD Convertible,179,Gasoline (Premium Unleaded Recommended),17,450,4000,jaguar f-type,4,FALSE
+911,Jaguar,F-TYPE P450 RWD Coupe,178,Gasoline (Premium Unleaded Recommended),17,450,4000,jaguar f-type,4,FALSE
+912,Jaguar,F-TYPE R AWD Convertible,175,Gasoline (Premium Unleaded Recommended),16,575,4500,jaguar f-type,4.5,FALSE
+913,Jaguar,F-TYPE R AWD Coupe,174,Gasoline (Premium Unleaded Recommended),16,575,4500,jaguar f-type,4.5,FALSE
+914,Jaguar,XF P250,260,Gasoline (Premium Unleaded Recommended),23,250,4000,jaguar xf,4,FALSE
+915,Jaguar,XF P300 AWD,267,Gasoline (Premium Unleaded Recommended),21,300,4500,jaguar xf,4.5,FALSE
+956,KIA,Forte,18,Gasoline (Regular Unleaded Recommended),22,201,3000,kia forte,3,TRUE
+957,KIA,Forte,19,Gasoline (Regular Unleaded Recommended),27,201,3500,kia forte,3.5,TRUE
+958,KIA,Forte,21,Gasoline (Regular Unleaded Recommended),28,147,3000,kia forte,3,TRUE
+959,KIA,Forte FE,20,Gasoline (Regular Unleaded Recommended),30,147,3000,kia forte,3,TRUE
+960,KIA,K5,15,Gasoline (Regular Unleaded Recommended),27,180,3500,kia k5,3.5,TRUE
+961,KIA,K5,17,Gasoline (Regular Unleaded Recommended),24,290,4000,kia k5,4,FALSE
+962,KIA,K5 AWD,16,Gasoline (Regular Unleaded Recommended),25,180,3500,kia k5,3.5,TRUE
+971,KIA,Seltos FWD,11,Gasoline (Regular Unleaded Recommended),28,147,3000,kia seltos,3,TRUE
+972,KIA,Soul,13,Gasoline (Regular Unleaded Recommended),27,147,3000,kia soul,3,TRUE
+973,KIA,Soul Eco dynamics,14,Gasoline (Regular Unleaded Recommended),29,147,3000,kia soul,3,TRUE
+974,KIA,Sportage FWD,2,Gasoline (Regular Unleaded Recommended),25,188,3500,kia sportage,3.5,TRUE
+975,KIA,Sportage FWD,2,Gasoline (Regular Unleaded Recommended),25,188,4000,kia sportage,4,TRUE
+1005,MASERATI,Ghibli Modena AWD,35,Gasoline (Premium Unleaded Required),17,424,5000,maserati ghibli,5,FALSE
+1006,MASERATI,Ghibli Trofeo,32,Gasoline (Premium Unleaded Required),13,572,5000,maserati ghibli,5,FALSE
+1007,MASERATI,Ghibli Trofeo,32,Gasoline (Premium Unleaded Required),13,572,5000,maserati ghibli,5,FALSE
+1010,MASERATI,Grancabrio Trofeo,73,Gasoline (Premium Unleaded Required),17,542,4500,maserati grancabrio,4.5,FALSE
+1013,MASERATI,Granturismo Modena,71,Gasoline (Premium Unleaded Required),18,483,4000,maserati granturismo,4,FALSE
+1014,MASERATI,Granturismo Trofeo,70,Gasoline (Premium Unleaded Required),18,542,4000,maserati granturismo,4,FALSE
+1015,MASERATI,MC20,50,Gasoline (Premium Unleaded Required),15,621,4000,maserati mc20,4,FALSE
+1016,MASERATI,MC20 Spyder,51,Gasoline (Premium Unleaded Required),15,621,4000,maserati mc20,4,FALSE
+1017,MASERATI,Quattroporte Modena AWD,33,Gasoline (Premium Unleaded Required),17,424,5000,maserati quattroporte,5,FALSE
+1037,MAZDA,MAZDA3 4-Door 2WD,306,Gasoline (Regular Unleaded Recommended),27,191,3500,mazda mazda3,3.5,TRUE
+1038,MAZDA,MAZDA3 4-Door 4WD,307,Gasoline (Regular Unleaded Recommended),26,191,3500,mazda mazda3,3.5,TRUE
+1039,MAZDA,MAZDA3 4-Door 4WD,315,Gasoline (Regular Unleaded Recommended),23,227,3500,mazda mazda3,3.5,TRUE
+1040,MAZDA,MAZDA3 5-Door 2WD,308,Gasoline (Regular Unleaded Recommended),26,191,3500,mazda mazda3,3.5,TRUE
+1041,MAZDA,MAZDA3 5-Door 2WD,309,Gasoline (Regular Unleaded Recommended),27,191,3500,mazda mazda3,3.5,TRUE
+1042,MAZDA,MAZDA3 5-Door 4WD,310,Gasoline (Regular Unleaded Recommended),26,191,3500,mazda mazda3,3.5,TRUE
+1043,MAZDA,MAZDA3 5-Door 4WD,316,Gasoline (Regular Unleaded Recommended),23,227,3500,mazda mazda3,3.5,TRUE
+1044,MAZDA,MX-5,401,Gasoline (Premium Unleaded Recommended),26,181,2750,mazda mx-5,2.75,TRUE
+1045,MAZDA,MX-5,402,Gasoline (Premium Unleaded Recommended),26,181,2750,mazda mx-5,2.75,TRUE
+1046,McLaren,750S Coupe,2,Gasoline (Premium Unleaded Recommended),15,740,3500,mclaren 750s,3.5,FALSE
+1047,McLaren,750S Spider,3,Gasoline (Premium Unleaded Recommended),15,740,3500,mclaren 750s,3.5,FALSE
+1099,MBX,AMG CLA 45 S 4MATIC,211,Gasoline (Premium Unleaded Required),20,416,4000,mbx amg,4,FALSE
+1120,MBX,AMG GT 55 4MATIC+ (coupe),533,Gasoline (Premium Unleaded Required),13,469,4500,mbx amg,4.5,FALSE
+1121,MBX,AMG GT 63 4MATIC+,530,Gasoline (Premium Unleaded Required),15,577,5000,mbx amg,5,FALSE
+1122,MBX,AMG GT 63 4MATIC+ (coupe),534,Gasoline (Premium Unleaded Required),13,577,4500,mbx amg,4.5,FALSE
+1129,MBX,AMG SL 55 4MATIC+,232,Gasoline (Premium Unleaded Required),14,469,4500,mbx amg,4.5,FALSE
+1130,MBX,AMG SL 63 4MATIC+,231,Gasoline (Premium Unleaded Required),14,577,4500,mbx amg,4.5,FALSE
+1185,MBX,Maybach S 680 4Matic,807,Gasoline (Premium Unleaded Required),12,621,5500,mbx maybach,5.5,FALSE
+1202,MTX,ECLIPSE CROSS 2WD,230,Gasoline (Regular Unleaded Recommended),25,152,3500,mtx eclipse,3.5,TRUE
+1203,MTX,MIRAGE,102,Gasoline (Regular Unleaded Recommended),36,78,2250,mtx mirage,2.25,TRUE
+1204,MTX,MIRAGE,102,Gasoline (Regular Unleaded Recommended),36,78,2500,mtx mirage,2.5,TRUE
+1205,MTX,MIRAGE G4,104,Gasoline (Regular Unleaded Recommended),35,78,2500,mtx mirage,2.5,TRUE
+1206,MTX,Outlander Sport 2WD,222,Gasoline (Regular Unleaded Recommended),24,148,3500,mtx outlander,3.5,TRUE
+1231,INFINITI,Q50,131,Gasoline (Premium Unleaded Required),20,300,4000,infiniti q50,4,FALSE
+1232,INFINITI,Q50 AWD,132,Gasoline (Premium Unleaded Required),19,300,4000,infiniti q50,4,FALSE
+1233,INFINITI,Q50 AWD RED SPORT,135,Gasoline (Premium Unleaded Required),19,400,4000,infiniti q50,4,FALSE
+1234,INFINITI,Q50 RED SPORT,133,Gasoline (Premium Unleaded Required),20,400,4000,infiniti q50,4,FALSE
+1235,INFINITI,QX50,990,Gasoline (Premium Unleaded Required),23,268,4000,infiniti qx50,4,FALSE
+1236,NISSAN,ALTIMA,211,Gasoline (Regular Unleaded Recommended),27,188,3500,nissan altima,3.5,TRUE
+1237,NISSAN,ALTIMA AWD,213,Gasoline (Regular Unleaded Recommended),26,182,3500,nissan altima,3.5,TRUE
+1238,NISSAN,ALTIMA SL/SR,217,Gasoline (Regular Unleaded Recommended),27,188,3500,nissan altima,3.5,TRUE
+1239,NISSAN,ALTIMA SR,221,Gasoline (Regular Unleaded Recommended),25,239,3500,nissan altima,3.5,FALSE
+1254,NISSAN,GT-R,71,Gasoline (Premium Unleaded Required),16,565,4000,nissan gt-r,4,FALSE
+1255,NISSAN,KICKS,106,Gasoline (Regular Unleaded Recommended),31,122,3000,nissan kicks,3,TRUE
+1260,NISSAN,MURANO AWD,43,Gasoline (Regular Unleaded Recommended),20,260,4500,nissan murano,4.5,FALSE
+1261,NISSAN,MURANO FWD,42,Gasoline (Regular Unleaded Recommended),20,260,4000,nissan murano,4,FALSE
+1262,NISSAN,ROGUE FWD,195,Gasoline (Regular Unleaded Recommended),30,201,3500,nissan rogue,3.5,TRUE
+1263,NISSAN,ROGUE FWD,195,Gasoline (Regular Unleaded Recommended),30,201,4000,nissan rogue,4,TRUE
+1264,NISSAN,ROGUE FWD SL/PLATINUM,196,Gasoline (Regular Unleaded Recommended),29,201,4000,nissan rogue,4,TRUE
+1265,NISSAN,SENTRA,205,Gasoline (Regular Unleaded Recommended),30,149,3500,nissan sentra,3.5,TRUE
+1266,NISSAN,SENTRA,205,Gasoline (Regular Unleaded Recommended),30,149,3500,nissan sentra,3.5,TRUE
+1267,NISSAN,SENTRA SR,206,Gasoline (Regular Unleaded Recommended),30,149,3500,nissan sentra,3.5,TRUE
+1268,NISSAN,SENTRA SR,206,Gasoline (Regular Unleaded Recommended),30,149,3500,nissan sentra,3.5,TRUE
+1269,NISSAN,VERSA,101,Gasoline (Regular Unleaded Recommended),32,122,3000,nissan versa,3,TRUE
+1270,NISSAN,VERSA,102,Gasoline (Regular Unleaded Recommended),27,122,2750,nissan versa,2.75,TRUE
+1271,NISSAN,Z,57,Gasoline (Premium Unleaded Required),18,400,4000,nissan z,4,FALSE
+1272,NISSAN,Z,58,Gasoline (Premium Unleaded Required),19,400,4000,nissan z,4,FALSE
+1273,NISSAN,Z NISMO,59,Gasoline (Premium Unleaded Required),17,420,4000,nissan z,4,FALSE
+1274,CERT,Pagani Huayra Roaster BC,3,Gasoline (Premium Unleaded Recommended),10,791,3500,cert pagani,3.5,FALSE
+1275,CERT,Pagani Imola,2,Gasoline (Premium Unleaded Recommended),10,791,3500,cert pagani,3.5,FALSE
+1276,Pagani,Pagani Utopia,1,Gasoline (Premium Unleaded Recommended),11,864,3500,pagani pagani,3.5,FALSE
+1388,Subaru,BRZ,1,Gasoline (Premium Unleaded Required),20,228,3000,subaru brz,3,TRUE
+1389,Subaru,BRZ,2,Gasoline (Premium Unleaded Required),21,228,3000,subaru brz,3,TRUE
+1390,Subaru,IMPREZA,6,Gasoline (Regular Unleaded Recommended),27,152,3500,subaru impreza,3.5,TRUE
+1391,Subaru,IMPREZA,9,Gasoline (Regular Unleaded Recommended),26,182,3500,subaru impreza,3.5,TRUE
+1392,Subaru,LEGACY,8,Gasoline (Regular Unleaded Recommended),27,182,4000,subaru legacy,4,TRUE
+1393,Subaru,LEGACY,13,Gasoline (Regular Unleaded Recommended),23,260,4000,subaru legacy,4,FALSE
+1394,Subaru,WRX,24,Gasoline (Premium Unleaded Recommended),19,271,3500,subaru wrx,3.5,FALSE
+1395,Subaru,WRX,25,Gasoline (Premium Unleaded Recommended),18,271,4000,subaru wrx,4,FALSE
+1544,Toyota,Supra 2.0,20,Gasoline (Premium Unleaded Recommended),25,255,3500,toyota supra,3.5,FALSE
+1545,Toyota,Supra 3.0,21,Gasoline (Premium Unleaded Recommended),23,382,3500,toyota supra,3.5,FALSE
+1546,Toyota,Supra 3.0,22,Gasoline (Premium Unleaded Recommended),19,382,3500,toyota supra,3.5,FALSE
+1547,LEXUS,ES 250 AWD,92,Gasoline (Regular Unleaded Recommended),25,202,4000,lexus es,4,TRUE
+1550,LEXUS,ES 350,83,Gasoline (Regular Unleaded Recommended),22,301,4000,lexus es,4,FALSE
+1551,LEXUS,ES 350 F SPORT,84,Gasoline (Regular Unleaded Recommended),22,301,4000,lexus es,4,FALSE
+1552,LEXUS,IS 300,68,Gasoline (Premium Unleaded Required),21,241,4000,lexus is,4,FALSE
+1553,LEXUS,IS 300 AWD,64,Gasoline (Premium Unleaded Required),19,260,4000,lexus is,4,FALSE
+1554,LEXUS,IS 350,65,Gasoline (Premium Unleaded Required),20,311,4000,lexus is,4,FALSE
+1555,LEXUS,IS 350 AWD,66,Gasoline (Premium Unleaded Required),19,311,4000,lexus is,4,FALSE
+1556,LEXUS,IS 500,67,Gasoline (Premium Unleaded Required),17,472,4000,lexus is,4,FALSE
+1557,LEXUS,LC 500,28,Gasoline (Premium Unleaded Required),16,471,4500,lexus lc,4.5,FALSE
+1558,LEXUS,LC 500 CONVERTIBLE,27,Gasoline (Premium Unleaded Required),15,471,4500,lexus lc,4.5,FALSE
+1561,LEXUS,LS 500,107,Gasoline (Premium Unleaded Required),18,416,5000,lexus ls,5,FALSE
+1562,LEXUS,LS 500 AWD,108,Gasoline (Premium Unleaded Required),17,416,5000,lexus ls,5,FALSE
+1567,LEXUS,NX 250,4,Gasoline (Regular Unleaded Recommended),26,203,4000,lexus nx,4,TRUE
+1568,LEXUS,NX 350 AWD F SPORT,24,Gasoline (Premium Unleaded Required),21,275,4000,lexus nx,4,FALSE
+1571,LEXUS,RC 300,74,Gasoline (Premium Unleaded Required),21,241,4000,lexus rc,4,FALSE
+1572,LEXUS,RC 300 AWD,71,Gasoline (Premium Unleaded Required),19,260,4000,lexus rc,4,FALSE
+1573,LEXUS,RC 350,72,Gasoline (Premium Unleaded Required),20,311,4000,lexus rc,4,FALSE
+1574,LEXUS,RC 350 AWD,73,Gasoline (Premium Unleaded Required),19,311,4000,lexus rc,4,FALSE
+1575,LEXUS,RC F,85,Gasoline (Premium Unleaded Required),16,472,4000,lexus rc,4,FALSE
+1576,LEXUS,RX 350,62,Gasoline (Premium Unleaded Required),22,275,4500,lexus rx,4.5,FALSE
+1589,TOYOTA,CAMRY,109,Gasoline (Regular Unleaded Recommended),22,301,4000,toyota camry,4,FALSE
+1590,TOYOTA,CAMRY AWD LE/SE,112,Gasoline (Regular Unleaded Recommended),25,202,3500,toyota camry,3.5,TRUE
+1591,TOYOTA,CAMRY AWD LE/SE,112,Gasoline (Regular Unleaded Recommended),25,202,4000,toyota camry,4,TRUE
+1592,TOYOTA,CAMRY AWD XLE/XSE,113,Gasoline (Regular Unleaded Recommended),25,202,4000,toyota camry,4,TRUE
+1597,TOYOTA,CAMRY LE/SE,114,Gasoline (Regular Unleaded Recommended),28,203,3500,toyota camry,3.5,TRUE
+1598,TOYOTA,CAMRY LE/SE,115,Gasoline (Regular Unleaded Recommended),28,203,3500,toyota camry,3.5,TRUE
+1599,TOYOTA,CAMRY TRD,110,Gasoline (Regular Unleaded Recommended),22,301,4000,toyota camry,4,FALSE
+1600,TOYOTA,CAMRY XLE/XSE,116,Gasoline (Regular Unleaded Recommended),27,203,3500,toyota camry,3.5,TRUE
+1601,TOYOTA,CAMRY XSE,111,Gasoline (Regular Unleaded Recommended),22,301,4000,toyota camry,4,FALSE
+1602,TOYOTA,COROLLA,97,Gasoline (Regular Unleaded Recommended),32,169,3000,toyota corolla,3,TRUE
+1603,TOYOTA,COROLLA,98,Gasoline (Regular Unleaded Recommended),31,169,3500,toyota corolla,3.5,TRUE
+1604,TOYOTA,COROLLA,199,Gasoline (Regular Unleaded Recommended),31,169,3500,toyota corolla,3.5,TRUE
+1605,TOYOTA,COROLLA CROSS,47,Gasoline (Regular Unleaded Recommended),31,169,3500,toyota corolla,3.5,TRUE
+1606,TOYOTA,COROLLA HATCHBACK,99,Gasoline (Regular Unleaded Recommended),32,169,3500,toyota corolla,3.5,TRUE
+1607,TOYOTA,COROLLA HATCHBACK XSE,100,Gasoline (Regular Unleaded Recommended),30,169,3500,toyota corolla,3.5,TRUE
+1616,TOYOTA,GR COROLLA,46,Gasoline (Premium Unleaded Required),21,300,3500,toyota gr,3.5,FALSE
+1617,TOYOTA,GR86,175,Gasoline (Premium Unleaded Required),20,228,3000,toyota gr86,3,TRUE
+1618,TOYOTA,GR86,176,Gasoline (Premium Unleaded Required),21,228,3000,toyota gr86,3,TRUE
+1635,TOYOTA,RAV4,36,Gasoline (Regular Unleaded Recommended),27,203,3500,toyota rav4,3.5,TRUE
+1741,Porsche,718 Boxster,201,Gasoline (Premium Unleaded Required),20,300,3500,porsche 718,3.5,FALSE
+1742,Porsche,718 Boxster,202,Gasoline (Premium Unleaded Required),21,300,3500,porsche 718,3.5,FALSE
+1743,Porsche,718 Boxster GTS 4.0,223,Gasoline (Premium Unleaded Required),17,414,3500,porsche 718,3.5,FALSE
+1744,Porsche,718 Boxster GTS 4.0,224,Gasoline (Premium Unleaded Required),19,414,3500,porsche 718,3.5,FALSE
+1745,Porsche,718 Boxster S,221,Gasoline (Premium Unleaded Required),19,350,3500,porsche 718,3.5,FALSE
+1746,Porsche,718 Boxster S,222,Gasoline (Premium Unleaded Required),19,350,3500,porsche 718,3.5,FALSE
+1747,Porsche,718 Cayman,211,Gasoline (Premium Unleaded Required),20,300,3500,porsche 718,3.5,FALSE
+1748,Porsche,718 Cayman,212,Gasoline (Premium Unleaded Required),21,300,3500,porsche 718,3.5,FALSE
+1749,Porsche,718 Cayman GTS 4.0,227,Gasoline (Premium Unleaded Required),17,414,3500,porsche 718,3.5,FALSE
+1750,Porsche,718 Cayman GTS 4.0,228,Gasoline (Premium Unleaded Required),19,414,3500,porsche 718,3.5,FALSE
+1751,Porsche,718 Cayman S,231,Gasoline (Premium Unleaded Required),19,350,3500,porsche 718,3.5,FALSE
+1752,Porsche,718 Cayman S,232,Gasoline (Premium Unleaded Required),19,350,3500,porsche 718,3.5,FALSE
+1753,Porsche,718 GT4 RS,248,Gasoline (Premium Unleaded Required),15,493,3500,porsche 718,3.5,FALSE
+1754,Porsche,718 Spyder RS,249,Gasoline (Premium Unleaded Required),14,493,3500,porsche 718,3.5,FALSE
+1755,Porsche,911 Carrera,102,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1756,Porsche,911 Carrera 4,116,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1757,Porsche,911 Carrera 4 Cabriolet,118,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1758,Porsche,911 Carrera 4 GTS,134,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1759,Porsche,911 Carrera 4 GTS,135,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1760,Porsche,911 Carrera 4 GTS Cabriolet,136,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1761,Porsche,911 Carrera 4 GTS Cabriolet,137,Gasoline (Premium Unleaded Required),16,473,4000,porsche 911,4,FALSE
+1762,Porsche,911 Carrera 4S,111,Gasoline (Premium Unleaded Required),17,443,4000,porsche 911,4,FALSE
+1763,Porsche,911 Carrera 4S,112,Gasoline (Premium Unleaded Required),18,443,4000,porsche 911,4,FALSE
+1764,Porsche,911 Carrera 4S Cabriolet,113,Gasoline (Premium Unleaded Required),17,443,4000,porsche 911,4,FALSE
+1765,Porsche,911 Carrera 4S Cabriolet,114,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1766,Porsche,911 Carrera Cabriolet,104,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1767,Porsche,911 Carrera GTS,130,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1768,Porsche,911 Carrera GTS,131,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1769,Porsche,911 Carrera GTS Cabriolet,132,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1770,Porsche,911 Carrera GTS Cabriolet,133,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1771,Porsche,911 Carrera S,105,Gasoline (Premium Unleaded Required),18,443,3500,porsche 911,3.5,FALSE
+1772,Porsche,911 Carrera S,106,Gasoline (Premium Unleaded Required),18,443,4000,porsche 911,4,FALSE
+1773,Porsche,911 Carrera S Cabriolet,107,Gasoline (Premium Unleaded Required),17,443,4000,porsche 911,4,FALSE
+1774,Porsche,911 Carrera S Cabriolet,108,Gasoline (Premium Unleaded Required),18,443,4000,porsche 911,4,FALSE
+1775,Porsche,911 Carrera T,109,Gasoline (Premium Unleaded Required),17,379,3500,porsche 911,3.5,FALSE
+1776,Porsche,911 Carrera T,110,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1777,Porsche,911 Dakar,119,Gasoline (Premium Unleaded Required),16,473,4000,porsche 911,4,FALSE
+1778,Porsche,911 GT3,150,Gasoline (Premium Unleaded Required),14,502,3500,porsche 911,3.5,FALSE
+1779,Porsche,911 GT3,151,Gasoline (Premium Unleaded Required),13,502,3500,porsche 911,3.5,FALSE
+1780,Porsche,911 GT3 RS,160,Gasoline (Premium Unleaded Required),14,518,3500,porsche 911,3.5,FALSE
+1781,Porsche,911 GT3 Touring,152,Gasoline (Premium Unleaded Required),14,502,3500,porsche 911,3.5,FALSE
+1782,Porsche,911 GT3 Touring,153,Gasoline (Premium Unleaded Required),13,502,3500,porsche 911,3.5,FALSE
+1783,Porsche,911 S/T,161,Gasoline (Premium Unleaded Required),13,518,3500,porsche 911,3.5,FALSE
+1784,Porsche,911 Targa 4,122,Gasoline (Premium Unleaded Required),18,379,4000,porsche 911,4,FALSE
+1785,Porsche,911 Targa 4 GTS,138,Gasoline (Premium Unleaded Required),17,473,4000,porsche 911,4,FALSE
+1786,Porsche,911 Targa 4 GTS,139,Gasoline (Premium Unleaded Required),16,473,4000,porsche 911,4,FALSE
+1787,Porsche,911 Targa 4S,120,Gasoline (Premium Unleaded Required),18,443,4000,porsche 911,4,FALSE
+1788,Porsche,911 Targa 4S,121,Gasoline (Premium Unleaded Required),17,443,4000,porsche 911,4,FALSE
+1789,Porsche,911 Turbo,140,Gasoline (Premium Unleaded Required),14,572,4000,porsche 911,4,FALSE
+1790,Porsche,911 Turbo Cabriolet,142,Gasoline (Premium Unleaded Required),14,572,4000,porsche 911,4,FALSE
+1791,Porsche,911 Turbo S,144,Gasoline (Premium Unleaded Required),14,640,4000,porsche 911,4,FALSE
+1792,Porsche,911 Turbo S Cabriolet,146,Gasoline (Premium Unleaded Required),14,640,4000,porsche 911,4,FALSE
+1793,Porsche,Panamera,601,Gasoline (Premium Unleaded Required),18,348,4500,porsche panamera,4.5,FALSE
+1794,Porsche,Panamera 4,630,Gasoline (Premium Unleaded Required),18,348,4500,porsche panamera,4.5,FALSE
+1869,Audi,RS 3,1,Gasoline (Premium Unleaded Recommended),19,401,4000,audi rs,4,FALSE
+1870,Audi,RS 5 Coupe,19,Gasoline (Premium Unleaded Recommended),18,444,4000,audi rs,4,FALSE
+1871,Audi,RS 5 Sportback,20,Gasoline (Premium Unleaded Recommended),18,444,4000,audi rs,4,FALSE
+1872,Audi,RS 5 Sportback,20,Gasoline (Premium Unleaded Recommended),18,444,4500,audi rs,4.5,FALSE
+1883,Audi,S4,51,Gasoline (Premium Unleaded Recommended),21,349,4000,audi s4,4,FALSE
+1884,Audi,S5 Cabriolet,54,Gasoline (Premium Unleaded Recommended),20,349,4500,audi s5,4.5,FALSE
+1885,Audi,S5 Coupe,52,Gasoline (Premium Unleaded Recommended),21,349,4000,audi s5,4,FALSE
+1886,Audi,S5 Sportback,53,Gasoline (Premium Unleaded Recommended),20,349,4000,audi s5,4,FALSE
+1895,Bentley,Continental GT,70,Gasoline (Premium Unleaded Recommended),12,650,5500,bentley continental,5.5,FALSE
+1896,Bentley,Continental GT,74,Gasoline (Premium Unleaded Required),14,542,5000,bentley continental,5,FALSE
+1897,Bentley,Continental GTC,71,Gasoline (Premium Unleaded Recommended),12,650,6000,bentley continental,6,FALSE
+1898,Bentley,Continental GTC,75,Gasoline (Premium Unleaded Required),14,542,5500,bentley continental,5.5,FALSE
+1899,Bentley,Flying Spur,72,Gasoline (Premium Unleaded Recommended),12,626,6000,bentley flying,6,FALSE
+1900,Bentley,Flying Spur,76,Gasoline (Premium Unleaded Required),15,542,5500,bentley flying,5.5,FALSE
+1903,Bugatti,Chiron Super Sport,68,Gasoline (Premium Unleaded Required),8,1600,4500,bugatti chiron,4.5,FALSE
+1904,Lamborghini,Huracan Coupe 2WD,16,Gasoline (Premium Unleaded Required),13,630,3500,lamborghini huracan,3.5,FALSE
+1905,Lamborghini,Huracan Coupe 2WD,16,Gasoline (Premium Unleaded Required),13,630,4000,lamborghini huracan,4,FALSE
+1906,Lamborghini,Huracan Spyder,14,Gasoline (Premium Unleaded Required),13,630,4000,lamborghini huracan,4,FALSE
+1907,Lamborghini,Huracan Sterrato,15,Gasoline (Premium Unleaded Required),13,602,4000,lamborghini huracan,4,FALSE
+1910,Lamborghini,Urus Performante,22,Gasoline (Premium Unleaded Recommended),14,591,5500,lamborghini urus,5.5,FALSE
+1911,Volkswagen,Atlas Cross Sport,3,Gasoline (Regular Unleaded Recommended),20,269,4500,volkswagen atlas,4.5,FALSE
+1912,Volkswagen,GLI,42,Gasoline (Regular Unleaded Recommended),26,228,3500,volkswagen gli,3.5,TRUE
+1913,Volkswagen,GLI,63,Gasoline (Regular Unleaded Recommended),24,228,3500,volkswagen gli,3.5,TRUE
+1914,Volkswagen,Golf R,26,Gasoline (Premium Unleaded Recommended),22,315,3500,volkswagen golf,3.5,FALSE
+1915,Volkswagen,Golf R,27,Gasoline (Premium Unleaded Recommended),20,315,3500,volkswagen golf,3.5,FALSE
+1916,Volkswagen,GTI,23,Gasoline (Regular Unleaded Recommended),24,241,3500,volkswagen gti,3.5,FALSE
+1917,Volkswagen,GTI,25,Gasoline (Regular Unleaded Recommended),23,241,3500,volkswagen gti,3.5,FALSE
+1926,Volkswagen,Jetta,29,Gasoline (Regular Unleaded Recommended),29,158,3000,volkswagen jetta,3,TRUE
+1927,Volkswagen,Jetta,58,Gasoline (Regular Unleaded Recommended),30,158,3000,volkswagen jetta,3,TRUE
+1928,Volkswagen,Jetta Sport/SE/SEL,59,Gasoline (Regular Unleaded Recommended),29,158,3500,volkswagen jetta,3.5,TRUE
+1929,Volkswagen,Taos,141,Gasoline (Regular Unleaded Recommended),28,158,3500,volkswagen taos,3.5,TRUE
+1946,Lotus,Emira,11,Gasoline (Regular Unleaded Recommended),16,400,3500,lotus emira,3.5,FALSE
+1947,Lotus,Emira,12,Gasoline (Regular Unleaded Recommended),18,400,3500,lotus emira,3.5,FALSE
+1948,Lotus,Emira,14,Gasoline (Regular Unleaded Recommended),21,400,3500,lotus emira,3.5,FALSE
