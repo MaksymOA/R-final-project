@@ -1,0 +1,11 @@
+project:
+  type: default
+  execute-dir: project
+  render:
+    - reports/Study.qmd
+    - reports/Presentation.qmd
+lang: uk
+execute:
+  warning: false
+  message: false
+  cache: false

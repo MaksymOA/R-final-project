@@ -1,0 +1,12 @@
+/.quarto/
+/renv/
+/*_files/
+/**/._*
+**/*_files/
+*.knit.md
+.Rhistory
+.RData
+Rplots.pdf
+/local/
+
+**/*.quarto_ipynb
