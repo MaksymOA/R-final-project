@@ -1,42 +1,108 @@
 :root {
   --r-main-font: "Segoe UI", Arial, sans-serif;
-  --r-heading-font: var(--r-main-font);
-  --r-main-font-size: 29px;
-  --r-main-color: #222a32;
-  --r-heading-color: #222a32;
-  --r-background-color: #fff;
-  --r-link-color: #405972;
+  --r-heading-font: Georgia, "Times New Roman", serif;
+  --r-main-font-size: 28px;
+  --r-main-color: #14263b;
+  --r-heading-color: #14263b;
+  --r-background-color: #f5f3ee;
+  --r-link-color: #375e7c;
+  --ink: #14263b;
+  --rule: #cdd4d9;
+  --rust: #a34430;
 }
 .reveal .slides { text-align: left; }
-.reveal .slides section { box-sizing: border-box; padding: 34px 70px; }
+.reveal .slides section { box-sizing: border-box; padding: 36px 76px 28px; }
 .reveal h2 {
-  font-size: 47px;
-  line-height: 1.12;
-  font-weight: 650;
-  letter-spacing: -.025em;
+  font-size: 53px;
+  line-height: 1.09;
+  font-weight: 700;
+  letter-spacing: -.028em;
   text-transform: none;
-  margin: 0 0 30px;
+  margin: 0 0 27px;
 }
-.reveal p, .reveal li { line-height: 1.48; }
+.reveal section:not(#cover):not(#conclusion) > h2::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 3px;
+  background: var(--rust);
+  margin-top: 17px;
+}
+.reveal p, .reveal li { line-height: 1.45; }
 .reveal li + li { margin-top: 15px; }
-.reveal table { width: 100%; font-size: 25px; }
+.reveal li::marker { color: var(--rust); }
+.reveal table { width: 100%; font-size: 24px; border-collapse: collapse; }
 .reveal table th, .reveal table td {
-  padding: 11px 13px;
-  border-bottom: 1px solid #d9dfe4;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
 }
-.reveal table th { font-weight: 600; }
-.reveal table + p { margin-top: 25px; }
-.reveal a { text-decoration: underline; text-underline-offset: 3px; }
-.reveal .caption p { color: #596674; font-size: 18px; margin-top: 24px; }
+.reveal table thead th { background: #e8ecee; color: var(--ink); font-weight: 650; }
+.reveal table tbody tr:nth-child(even) { background: #efeee9; }
+.reveal table + p { margin-top: 24px; }
+.reveal a { text-decoration: underline; text-underline-offset: 4px; }
+.reveal .caption p { color: #495c6c; font-size: 18px; margin: 20px 0 0; }
 .reveal .html-widget { max-width: 100%; }
-.reveal #cover { padding-top: 140px; }
-.reveal #cover h2 { max-width: 950px; font-size: 72px; }
-.reveal #cover p:last-of-type { color: #596674; font-size: 23px; margin-top: 48px; }
-.reveal #epa2024 h2 { margin-bottom: 12px; }
-.reveal #epa2024 figure { margin: 0; }
+.reveal #cover { min-height: 690px; padding-top: 125px; }
+.reveal #cover, .reveal #conclusion { color: #edf1f4; }
+.reveal #cover h2, .reveal #conclusion h2 { color: #fffaf2; }
+.reveal #cover h2 { width: 52%; font-size: 68px; margin-bottom: 25px; }
+.reveal #cover h2::before {
+  content: ""; display: block; width: 77px; height: 4px; background: #f4ab87; margin-bottom: 25px;
+}
+.reveal #cover > p { width: 46%; color: #cfdae5; }
+.reveal #cover > p:last-of-type { color: #cfdae5; font-size: 22px; margin-top: 38px; }
+.reveal .cover-plot { position: absolute; top: 95px; right: 63px; width: 44%; }
+.reveal .cover-plot figure, .reveal #epa2024 figure { margin: 0; }
+.reveal .cover-plot img {
+  display: block; width: 100%; border: 1px solid #40586e; border-radius: 6px;
+}
+.reveal #research > ol {
+  list-style: none; counter-reset: research; display: block; margin: 33px 0 0; padding: 0;
+}
+.reveal #research > ol li {
+  counter-increment: research; display: grid; grid-template-columns: 66px 1fr;
+  padding: 16px 0; border-bottom: 1px solid var(--rule); margin: 0;
+}
+.reveal #research > ol li::before {
+  content: counter(research, decimal-leading-zero);
+  color: var(--rust); font: 28px Georgia, serif; align-self: center;
+}
+.reveal #source-data > ul, .reveal #adjusted > ul {
+  margin: 14px 0 4px; list-style: none;
+  border-left: 3px solid #62849f; padding: 12px 31px; background: #e8ecee;
+}
+.reveal #adjusted > ul strong { color: var(--rust); }
+.reveal #models tbody tr:last-child td:first-child { font-weight: 650; }
+.reveal #replication tbody td:last-child { color: #236961; font-weight: 700; }
+.reveal #historical h2, .reveal #robustness h2 { margin-bottom: 18px; }
+.reveal #robustness .html-widget + p { margin-top: 5px; }
+.reveal #forecast .forecast-table { margin-top: 14px; }
+.reveal .forecast-table th:first-child { width: 38%; text-align: left; }
+.reveal .forecast-table thead th:nth-child(2) { width: 48%; text-align: left; }
+.reveal .forecast-table th:last-child, .reveal .forecast-table td:last-child { text-align: right; }
+.reveal .forecast-table th, .reveal .forecast-table td { padding-top: 17px; padding-bottom: 17px; }
+.reveal .forecast-table tbody th { font-weight: 500; }
+.reveal .forecast-table .rmse { white-space: nowrap; }
+.reveal .forecast-table .bar-track {
+  width: 77%; display: inline-block; height: 12px; background: #dde3e5;
+  vertical-align: middle; margin-right: 14px; border-radius: 3px;
+}
+.reveal .bar-track span { display: block; height: 100%; border-radius: inherit; }
+.reveal .forecast-table .value { font-size: 22px; font-variant-numeric: tabular-nums; }
+.reveal #epa2024 h2 { margin-bottom: 7px; }
 .reveal #epa2024 img { display: block; margin: 0 auto; }
 .reveal #epa2024 table { font-size: 21px; }
-.reveal #epa2024 th, .reveal #epa2024 td { padding: 5px 12px; }
+.reveal #epa2024 th, .reveal #epa2024 td { padding: 5px 13px; }
+.reveal #epa2024 tbody tr:first-child td:last-child,
+.reveal #epa2024 tbody tr:last-child td:nth-child(3) { font-weight: 700; color: #236961; }
 .reveal #epa2024 .caption p { margin-top: 12px; }
-.reveal .slide-number { background: transparent; color: #596674; }
-.reveal .progress { color: #718190; }
+.reveal #conclusion h2 { font-size: 69px; margin-bottom: 30px; }
+.reveal #conclusion ul { margin: 0; list-style: none; max-width: 1020px; }
+.reveal #conclusion li { border-top: 1px solid #40586e; padding: 17px 0; margin: 0; }
+.reveal #conclusion .caption a { color: #f4ab87; }
+.reveal .slide-number { background: #f5f3ee; color: #495c6c; border-radius: 3px; }
+.reveal .slide-menu-button a { color: #375e7c; }
+.reveal:has(#cover.present, #conclusion.present) .slide-menu-button a,
+.reveal:has(#cover.present, #conclusion.present) .slide-number a { color: #cfdae5; }
+.reveal .progress { color: #a34430; }

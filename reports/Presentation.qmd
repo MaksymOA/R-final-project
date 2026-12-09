@@ -22,6 +22,7 @@ execute:
 #| include: false
 if (.Platform$OS.type == "windows") invisible(Sys.setlocale("LC_CTYPE", "Ukrainian_Ukraine.utf8"))
 library(data.table)
+suppressPackageStartupMessages(library(ggplot2))
 suppressPackageStartupMessages(library(plotly))
 tab <- function(name) fread(paste0("outputs/tables/", name, ".csv"))
 replication <- tab("replication")
@@ -36,31 +37,55 @@ modern_cv <- tab("epa_cv_comparison")
 modern_support <- tab("epa_support")
 fmt <- function(x, digits = 3) formatC(x, format = "f", digits = digits, decimal.mark = ",")
 show_table <- function(x, headers) knitr::kable(x, col.names = headers, align = c("l", rep("r", ncol(x) - 1)))
-accent <- "#954d3a"
-muted <- "#6c7681"
+ink <- "#14263b"
+accent <- "#bd5038"
+muted <- "#486887"
+canvas <- "#f5f3ee"
+d <- tab("eda_points")
+k <- tab("replication_curves")
 style_plot <- function(p, x_title, y_title, left = 100, bottom = 70) {
-  p <- layout(p, font = list(family = "Segoe UI, Arial", size = 20, color = "#222a32"),
+  p <- layout(p, font = list(family = "Segoe UI, Arial", size = 20, color = ink),
     margin = list(l = left, r = 25, t = 18, b = bottom),
-    paper_bgcolor = "white", plot_bgcolor = "white",
-    legend = list(orientation = "h", x = 0, y = 1.08),
-    xaxis = list(title = x_title, gridcolor = "#e5e8eb"),
-    yaxis = list(title = y_title, gridcolor = "#e5e8eb"))
+    paper_bgcolor = canvas, plot_bgcolor = canvas,
+    legend = list(orientation = "h", x = 0, y = 1.11),
+    xaxis = list(title = x_title, gridcolor = "#dce1e4"),
+    yaxis = list(title = y_title, gridcolor = "#dce1e4"))
   config(p, displayModeBar = FALSE, scrollZoom = FALSE)
 }
 ```
 
-## Потужність автомобіля і витрата пального {#cover}
+## Потужність автомобіля і витрата пального {#cover data-background-color="#122338"}
 
 Автомобілі 1970–1982 років і бензинові моделі 2024 року
 
 Басок Максим\
 Фінальний проєкт
 
+::: {.cover-plot}
+```{r}
+#| fig-width: 5.5
+#| fig-height: 5.1
+#| out-width: "100%"
+#| fig-alt: "Історичні автомобілі. Зі зростанням потужності крива MPG спочатку спадає, а потім вирівнюється."
+ggplot(d, aes(horsepower, mpg)) +
+  geom_point(color = "#94b2c8", alpha = .50, size = 1.65) +
+  geom_line(data = k, aes(y = M2), color = "#f4ab87", linewidth = 1.35) +
+  labs(title = "Auto MPG", x = "Потужність, к.с.", y = "Міський MPG") +
+  scale_x_continuous(breaks = c(50, 100, 150, 200)) +
+  theme_minimal(base_size = 14) +
+  theme(plot.background = element_rect(fill = "#172d45", color = NA),
+    plot.title = element_text(color = "#ffffff", face = "bold", margin = margin(b = 10)),
+    axis.text = element_text(color = "#bcccdc"), axis.title = element_text(color = "#bcccdc"),
+    panel.grid.major = element_line(color = "#36516b", linewidth = .35),
+    panel.grid.minor = element_blank(), plot.margin = margin(22, 22, 20, 20))
+```
+:::
+
 ::: {.notes}
 Добрий день. Я досліджував зв’язок між потужністю автомобіля і тим, скільки миль він проїжджає на галоні пального. Почав із прикладу з підручника, де цей зв’язок краще описувала крива. Далі перевірив, що буде, якщо врахувати інші характеристики авто. Наприкінці порівняв результат із даними за 2024 рік.
 :::
 
-## Що я хотів перевірити
+## Що я хотів перевірити {#research}
 
 1. Чи отримаю ті самі оцінки, що й автори підручника?
 2. Чи залишиться вигин після врахування маси, року та походження?
@@ -74,7 +99,7 @@ style_plot <- function(p, x_title, y_title, left = 100, bottom = 70) {
 У підручнику порівнюють дві регресії. Перша описує зв’язок прямою, а друга додає квадрат потужності. Я спочатку перевірив, чи відтворюються обидва R-квадрати й коефіцієнт квадрата. Потім подивився, чи зберігається вигин, коли порівнюємо авто зі схожою масою, роком і походженням. Окремо мене цікавило, чи допомагає такий вигин прогнозувати економічність сучасних авто.
 :::
 
-## Дані Auto MPG
+## Дані Auto MPG {#source-data}
 
 - `r sample$n_raw` записів про моделі `r sample$min_year`–`r sample$max_year` років. У `r sample$missing_hp` записах бракувало потужності.
 - Для основного аналізу залишилося `r sample$n` записів.
@@ -88,11 +113,9 @@ style_plot <- function(p, x_title, y_title, left = 100, bottom = 70) {
 У цьому наборі кожен рядок описує автомобільну модель. Потужність виміряно в кінських силах, масу у фунтах. Оскільки потужність потрібна для всіх формул, у головному аналізі я використав 392 повні записи. Ще окремо перевірив, що станеться, якщо повернути шість рядків і підставити медіану потужності. Деякі назви повторюються, тому під час перевірки прогнозу однакові назви тримав в одній групі.
 :::
 
-## Як потужність пов’язана з MPG
+## Як потужність пов’язана з MPG {#historical}
 
 ```{r}
-d <- tab("eda_points")
-k <- tab("replication_curves")
 p <- plot_ly(height = 420, width = 1070)
 p <- add_markers(p, x = d$horsepower, y = d$mpg, name = "Автомобілі",
   marker = list(color = muted, opacity = .48, size = 7))
@@ -107,7 +130,7 @@ style_plot(p, "Потужність, к.с.", "Міський MPG")
 Кожна точка на графіку відповідає одному запису. Якщо йти зліва направо, видно, що на нижчих рівнях потужності MPG падає швидше. Далі крива вирівнюється, а пряма продовжує спадати з тим самим нахилом. Праворуч точок менше, тож за невеликим підйомом у кінці я б не робив окремого висновку.
 :::
 
-## Які моделі я порівняв
+## Які моделі я порівняв {#models}
 
 | Модель | Що входить у формулу |
 |---|---|
@@ -135,7 +158,7 @@ show_table(replication[, .(
 Для прямої вийшло 0,606, для кривої 0,688. Коефіцієнт квадрата у вихідних одиницях теж збігся з підручником. R-квадрат тут показує, наскільки добре моделі описують ті самі дані, на яких їх оцінили. Щоб перевірити точність прогнозу, я окремо відкладаю частину даних.
 :::
 
-## Що змінилося після врахування маси, року й походження
+## Що змінилося після врахування маси, року й походження {#adjusted}
 
 - Вигин став слабшим. Коефіцієнт квадрата становить **`r fmt(core$estimate)`**, 95% довірчий інтервал від `r fmt(core$lower)` до `r fmt(core$upper)`.
 - Для авто з однаковою масою, роком і походженням модель дає приблизно на **`r fmt(abs(contrast[model == "M3", estimate]), 2)` MPG менше** при 110 к.с., ніж при 100 к.с.
@@ -151,11 +174,12 @@ checks <- c("Основна модель", "Похибки HC3", "Заповне
   "Без впливових записів", "З об’ємом двигуна", "Рік як категорія")
 p <- plot_ly(x = robust$estimate, y = checks, type = "scatter", mode = "markers",
   error_x = list(type = "data", symmetric = FALSE, array = robust$upper - robust$estimate,
-    arrayminus = robust$estimate - robust$lower, color = muted, thickness = 2),
+    arrayminus = robust$estimate - robust$lower, color = muted, thickness = 2.6),
   marker = list(color = accent, size = 10), width = 1070, height = 400)
 p <- style_plot(p, "Коефіцієнт квадрата потужності та 95% ДІ", "", left = 290)
 layout(p, yaxis = list(categoryorder = "array", categoryarray = rev(checks)),
-  xaxis = list(range = c(-.006, .115)),
+  xaxis = list(range = c(-.006, .115), tickvals = seq(0, .10, .02),
+    ticktext = c("0", fmt(seq(.02, .10, .02), 2))),
   shapes = list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
     line = list(color = muted, dash = "dash", width = 2))))
 ```
@@ -166,13 +190,24 @@ layout(p, yaxis = list(categoryorder = "array", categoryarray = rev(checks)),
 Крапка показує оцінку квадрата, а відрізок її довірчий інтервал. Перший рядок є основним розрахунком. В інших я по черзі змінював спосіб оцінки похибки, повертав пропуски, вилучав впливові записи, додавав об’єм двигуна або враховував рік категоріями. Величина оцінки дещо змінювалася, а знак зберігався. Ці перевірки спираються переважно на ті самі дані.
 :::
 
-## Точність прогнозу для історичних авто
+## Точність прогнозу для історичних авто {#forecast}
 
 ```{r}
-show_table(data.frame(
-  model = c("Пряма", "Крива", "Крива з додатковими ознаками"),
-  rmse = fmt(cv$RMSE, 2), mae = fmt(cv$MAE, 2)),
-  c("Модель", "RMSE, MPG", "MAE, MPG"))
+forecast_labels <- c("Пряма", "Крива", "Крива з додатковими ознаками")
+forecast_cols <- c(muted, accent, "#207673")
+rmse_limit <- ceiling(max(cv$RMSE))
+rows <- Map(function(label, rmse, mae, color) {
+  htmltools::tags$tr(
+    htmltools::tags$th(scope = "row", label),
+    htmltools::tags$td(class = "rmse", htmltools::tags$span(class = "bar-track",
+      htmltools::tags$span(style = sprintf("width:%.2f%%;background:%s", 100 * rmse / rmse_limit, color))),
+      htmltools::tags$span(class = "value", fmt(rmse, 2))),
+    htmltools::tags$td(fmt(mae, 2)))
+}, forecast_labels, cv$RMSE, cv$MAE, forecast_cols)
+htmltools::browsable(htmltools::tags$table(class = "forecast-table",
+  htmltools::tags$thead(htmltools::tags$tr(htmltools::tags$th("Модель"),
+    htmltools::tags$th("RMSE, MPG"), htmltools::tags$th("MAE, MPG"))),
+  do.call(htmltools::tags$tbody, unname(rows))))
 ```
 
 Усі три моделі перевірено на тих самих п’яти групових розбиттях. Менше значення означає точніший прогноз.
@@ -184,9 +219,34 @@ show_table(data.frame(
 ## Що показали дані за 2024 рік? {#epa2024}
 
 ```{r}
-#| out-width: "890px"
+#| fig-width: 11.3
+#| fig-height: 3.45
+#| out-width: "1110px"
 #| fig-alt: "Криві Auto MPG помітно розходяться, а підгонки EPA 2024 майже збігаються."
-knitr::include_graphics(normalizePath("outputs/figures/epa_comparison.png", winslash = "/"))
+epa_cars <- fread("data/processed/epa_2024_passenger_gasoline.csv")[in_shared_range == TRUE]
+comparison_curves <- tab("epa_curves")
+cohort_labels <- unique(comparison_curves$cohort)
+comparison_points <- rbind(
+  d[between(horsepower, modern_support$hp_min, modern_support$hp_max),
+    .(cohort = cohort_labels[1], horsepower, mpg)],
+  epa_cars[, .(cohort = cohort_labels[2], horsepower, mpg)])
+comparison_lines <- melt(comparison_curves, id.vars = c("cohort", "horsepower"),
+  measure.vars = c("linear", "quadratic"))
+ggplot(comparison_points, aes(horsepower, mpg)) +
+  geom_point(size = 1.55, alpha = .43, color = muted) +
+  geom_line(data = comparison_lines, aes(y = value, color = variable, linetype = variable),
+    linewidth = 1) +
+  facet_wrap(~cohort) +
+  scale_color_manual(values = c(muted, accent), labels = c("Пряма", "Крива")) +
+  scale_linetype_manual(values = c("dashed", "solid"), labels = c("Пряма", "Крива")) +
+  labs(x = "Потужність, к.с.", y = "Міський MPG", color = NULL, linetype = NULL) +
+  theme_minimal(base_size = 16) +
+  theme(plot.background = element_rect(fill = canvas, color = NA),
+    legend.position = "top", legend.justification = "left",
+    strip.text = element_text(face = "bold", color = ink),
+    panel.grid.major = element_line(color = "#dce1e4", linewidth = .38),
+    panel.grid.minor = element_blank(), panel.spacing.x = grid::unit(1.4, "lines"),
+    plot.margin = margin(0, 8, 2, 3))
 ```
 
 ```{r}
@@ -204,7 +264,7 @@ show_table(data.frame(
 Для цієї перевірки взяв бензинові легкові авто 2024 року без гібридів. Щоб порівнювати подібний діапазон, залишив в обох наборах від 78 до 230 кінських сил. Моделі оцінив окремо для кожної вибірки. Ліворуч крива зменшує помилку з 4,11 до 3,82 MPG. Праворуч лінії майже збігаються, а пряма дає меншу помилку: 2,55 проти 2,79. Після врахування маси напрям порівняння зберігся. Протоколи вимірювання MPG в джерелах різняться, тому тут порівнюю користь кривої всередині кожної вибірки.
 :::
 
-## Висновки
+## Висновки {#conclusion data-background-color="#122338"}
 
 - На Auto MPG я відтворив результат підручника. Вигин зберігся після врахування характеристик автомобіля.
 - Для бензинових авто 2024 року в діапазоні 78–230 к.с. точніший прогноз дала пряма.
