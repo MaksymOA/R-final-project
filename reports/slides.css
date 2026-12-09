@@ -1,46 +1,42 @@
 :root {
   --r-main-font: "Segoe UI", Arial, sans-serif;
-  --r-heading-font: "Segoe UI", Arial, sans-serif;
-  --r-main-font-size: 27px;
-  --r-main-color: #30293c;
-  --r-heading-color: #30293c;
-  --r-background-color: #f8f5ef;
-  --r-link-color: #9e3929;
+  --r-heading-font: var(--r-main-font);
+  --r-main-font-size: 29px;
+  --r-main-color: #222a32;
+  --r-heading-color: #222a32;
+  --r-background-color: #fff;
+  --r-link-color: #405972;
 }
 .reveal .slides { text-align: left; }
-.reveal .slides > section { box-sizing: border-box; padding: 26px 52px 30px; }
-.reveal h1, .reveal h2, .reveal h3 { text-transform: none; letter-spacing: -.035em; }
-.reveal h2 { font-size: 43px; font-weight: 690; margin: 6px 0 34px; border-bottom: 2px solid #bdadbc; padding-bottom: 18px; }
-.reveal h3 { font-size: 30px; color: #6a4b75; }
-.reveal p { line-height: 1.45; margin: 20px 0; }
-.reveal .hero { margin: 28px 0; padding: 20px 26px; border-left: 6px solid #ad422e; background: #eee4e7; }
-.reveal .hero strong { color: #9e3929; font-size: 1.55em; font-weight: 720; }
-.reveal .hero p { margin: 0; }
-.reveal .source { position: absolute; left: 52px; right: 52px; bottom: 22px; border-top: 1px solid #d5cbd0; padding-top: 9px; color: #655b6b; font-size: 16px; }
-.reveal .source p { margin: 0; }
-.reveal .columns { display: flex; gap: 38px; }
-.reveal .column { min-width: 0; box-sizing: border-box; }
-.reveal table { width: 100%; font-size: 24px; }
-.reveal table th { color: #6a4b75; }
-.reveal table td, .reveal table th { padding: 12px 14px; }
-.reveal .html-widget { max-width: 100%; }
-.reveal #title-slide { color: #f8f5ef; background: #33253d; padding: 66px 62px; text-align: left; }
-.reveal #title-slide h1 { color: #fffaf4; font-size: 72px; line-height: 1.06; max-width: 1100px; margin-top: 70px; }
-.reveal #title-slide .subtitle { color: #ffc3a3; font-size: 28px; }
-.reveal #title-slide .quarto-title-author { color: #efe1ef; }
-.reveal .slide-number { background: #33253d; color: #fffaf4; padding: 7px; }
-.reveal .progress { color: #ad422e; }
-.reveal #cover { background: #33253d; color: #fffaf4; padding: 68px 65px; }
-.reveal #cover h2 { color: #fffaf4; font-size: 78px; border: 0; margin-top: 18px; padding-bottom: 0; }
-.reveal #cover .hero { background: #4e3c57; border-color: #ffc3a3; }
-.reveal #cover .hero strong { color: #ffc3a3; }
-.reveal #epa2024 h2 { margin-bottom: 14px; }
-.reveal #epa2024 figure { margin: 0; }
-.reveal #epa2024 img { display: block; margin: 0 auto; max-height: 345px; }
-.reveal .epa-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.reveal .epa-metrics > div { padding: 10px 18px; background: #eee4e7; border-left: 4px solid #ad422e; }
-.reveal .epa-metrics p { margin: 0; font-size: 20px; line-height: 1.3; }
-.reveal .epa-metrics strong { color: #9e3929; font-size: 29px; }
-@media (prefers-reduced-motion: reduce) {
-  .reveal .slides section { transition: none !important; }
+.reveal .slides section { box-sizing: border-box; padding: 34px 70px; }
+.reveal h2 {
+  font-size: 47px;
+  line-height: 1.12;
+  font-weight: 650;
+  letter-spacing: -.025em;
+  text-transform: none;
+  margin: 0 0 30px;
 }
+.reveal p, .reveal li { line-height: 1.48; }
+.reveal li + li { margin-top: 15px; }
+.reveal table { width: 100%; font-size: 25px; }
+.reveal table th, .reveal table td {
+  padding: 11px 13px;
+  border-bottom: 1px solid #d9dfe4;
+}
+.reveal table th { font-weight: 600; }
+.reveal table + p { margin-top: 25px; }
+.reveal a { text-decoration: underline; text-underline-offset: 3px; }
+.reveal .caption p { color: #596674; font-size: 18px; margin-top: 24px; }
+.reveal .html-widget { max-width: 100%; }
+.reveal #cover { padding-top: 140px; }
+.reveal #cover h2 { max-width: 950px; font-size: 72px; }
+.reveal #cover p:last-of-type { color: #596674; font-size: 23px; margin-top: 48px; }
+.reveal #epa2024 h2 { margin-bottom: 12px; }
+.reveal #epa2024 figure { margin: 0; }
+.reveal #epa2024 img { display: block; margin: 0 auto; }
+.reveal #epa2024 table { font-size: 21px; }
+.reveal #epa2024 th, .reveal #epa2024 td { padding: 5px 12px; }
+.reveal #epa2024 .caption p { margin-top: 12px; }
+.reveal .slide-number { background: transparent; color: #596674; }
+.reveal .progress { color: #718190; }
