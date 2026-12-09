@@ -43,6 +43,16 @@ muted <- "#486887"
 canvas <- "#f5f3ee"
 d <- tab("eda_points")
 k <- tab("replication_curves")
+epa_cars <- fread("data/processed/epa_2024_passenger_gasoline.csv")
+deck_theme <- function() {
+  theme_minimal(base_size = 16) +
+    theme(plot.background = element_rect(fill = canvas, color = NA),
+      legend.position = "top", legend.justification = "left",
+      strip.text = element_text(face = "bold", color = ink),
+      panel.grid.major = element_line(color = "#dce1e4", linewidth = .38),
+      panel.grid.minor = element_blank(), panel.spacing.x = grid::unit(1.4, "lines"),
+      plot.margin = margin(4, 12, 4, 4))
+}
 style_plot <- function(p, x_title, y_title, left = 100, bottom = 70) {
   p <- layout(p, font = list(family = "Segoe UI, Arial", size = 20, color = ink),
     margin = list(l = left, r = 25, t = 18, b = bottom),
@@ -216,6 +226,41 @@ htmltools::browsable(htmltools::tags$table(class = "forecast-table",
 Я розділив дані на п’ять частин, залишаючи записи з однаковими назвами разом. Кожного разу навчав моделі на чотирьох частинах, а прогноз перевіряв на п’ятій. За RMSE модель з кривою дала меншу помилку, ніж пряма. Після додавання маси, року й походження помилка ще зменшилася. RMSE сильніше враховує великі промахи, а MAE показує середню абсолютну помилку.
 :::
 
+## Чому саме 78–230 к.с.? {#hp-range}
+
+```{r}
+#| fig-width: 11.3
+#| fig-height: 3.95
+#| out-width: "1080px"
+#| fig-alt: "Розподіли потужності. Основна частина історичної вибірки потрапляє в заштрихований діапазон 78–230 к.с., тоді як більшість сучасних авто потужніші."
+coverage <- rbind(d[, .(cohort = "Auto MPG", horsepower)],
+  epa_cars[, .(cohort = "EPA 2024", horsepower)])
+coverage[, share := 100 / .N, by = cohort]
+coverage_limit <- 800
+ggplot(coverage, aes(horsepower, weight = share)) +
+  annotate("rect", xmin = modern_support$hp_min, xmax = modern_support$hp_max,
+    ymin = -Inf, ymax = Inf, fill = "#dbe8e3") +
+  geom_histogram(binwidth = 20, boundary = 0, fill = muted, color = canvas, linewidth = .25) +
+  geom_vline(xintercept = unlist(modern_support), color = "#207673",
+    linewidth = .65, linetype = "dashed") +
+  facet_wrap(~cohort) +
+  scale_x_continuous(breaks = seq(0, coverage_limit, by = 100)) +
+  coord_cartesian(xlim = c(0, coverage_limit),
+    expand = c(top = TRUE, left = FALSE, bottom = FALSE, right = FALSE)) +
+  labs(x = "Потужність, к.с.", y = "Частка записів у вибірці, %") +
+  deck_theme() + theme(panel.spacing.x = grid::unit(2.2, "lines"))
+```
+
+У виділений діапазон потрапили **`r modern_cv[1, n]` із `r nrow(d)`** історичних записів і **`r modern_cv[2, n]` із `r nrow(epa_cars)`** сучасних конфігурацій.
+
+::: {.caption}
+Праворуч за межами графіка ще `r sum(epa_cars$horsepower > coverage_limit)` записів EPA з потужністю понад `r coverage_limit` к.с.
+:::
+
+::: {.notes}
+Порівняймо, яку потужність мають авто в обох наборах. На графіку виділено діапазон, який є в обох джерелах. Більшість сучасних конфігурацій виходить за його праву межу, тому для прямого порівняння залишилося 128 із 410. Стовпчики показують частки в кожній вибірці окремо, тож висоту можна порівняти навіть за різної кількості записів.
+:::
+
 ## Що показали дані за 2024 рік? {#epa2024}
 
 ```{r}
@@ -223,13 +268,12 @@ htmltools::browsable(htmltools::tags$table(class = "forecast-table",
 #| fig-height: 3.45
 #| out-width: "1110px"
 #| fig-alt: "Криві Auto MPG помітно розходяться, а підгонки EPA 2024 майже збігаються."
-epa_cars <- fread("data/processed/epa_2024_passenger_gasoline.csv")[in_shared_range == TRUE]
 comparison_curves <- tab("epa_curves")
 cohort_labels <- unique(comparison_curves$cohort)
 comparison_points <- rbind(
   d[between(horsepower, modern_support$hp_min, modern_support$hp_max),
     .(cohort = cohort_labels[1], horsepower, mpg)],
-  epa_cars[, .(cohort = cohort_labels[2], horsepower, mpg)])
+  epa_cars[in_shared_range == TRUE, .(cohort = cohort_labels[2], horsepower, mpg)])
 comparison_lines <- melt(comparison_curves, id.vars = c("cohort", "horsepower"),
   measure.vars = c("linear", "quadratic"))
 ggplot(comparison_points, aes(horsepower, mpg)) +
@@ -240,13 +284,7 @@ ggplot(comparison_points, aes(horsepower, mpg)) +
   scale_color_manual(values = c(muted, accent), labels = c("Пряма", "Крива")) +
   scale_linetype_manual(values = c("dashed", "solid"), labels = c("Пряма", "Крива")) +
   labs(x = "Потужність, к.с.", y = "Міський MPG", color = NULL, linetype = NULL) +
-  theme_minimal(base_size = 16) +
-  theme(plot.background = element_rect(fill = canvas, color = NA),
-    legend.position = "top", legend.justification = "left",
-    strip.text = element_text(face = "bold", color = ink),
-    panel.grid.major = element_line(color = "#dce1e4", linewidth = .38),
-    panel.grid.minor = element_blank(), panel.spacing.x = grid::unit(1.4, "lines"),
-    plot.margin = margin(0, 8, 2, 3))
+  deck_theme()
 ```
 
 ```{r}
@@ -261,7 +299,7 @@ show_table(data.frame(
 :::
 
 ::: {.notes}
-Для цієї перевірки взяв бензинові легкові авто 2024 року без гібридів. Щоб порівнювати подібний діапазон, залишив в обох наборах від 78 до 230 кінських сил. Моделі оцінив окремо для кожної вибірки. Ліворуч крива зменшує помилку з 4,11 до 3,82 MPG. Праворуч лінії майже збігаються, а пряма дає меншу помилку: 2,55 проти 2,79. Після врахування маси напрям порівняння зберігся. Протоколи вимірювання MPG в джерелах різняться, тому тут порівнюю користь кривої всередині кожної вибірки.
+Для EPA я взяв бензинові легкові авто без гібридів. Моделі оцінив окремо для кожної вибірки. Ліворуч крива зменшує помилку з 4,11 до 3,82 MPG. Праворуч лінії майже збігаються, а пряма дає меншу помилку: 2,55 проти 2,79. Після врахування маси напрям порівняння зберігся. Протоколи вимірювання MPG в джерелах різняться, тому тут порівнюю користь кривої всередині кожної вибірки.
 :::
 
 ## Висновки {#conclusion data-background-color="#122338"}
@@ -293,8 +331,45 @@ show_table(era[, .(period, fmt(estimate), fmt(lower), fmt(upper), subset_n)],
 
 ## Додаток. Перевірка з випадковою ознакою {#placebo}
 
+```{r}
+#| fig-width: 11.3
+#| fig-height: 3.85
+#| out-width: "1080px"
+#| fig-alt: "Абсолютні t-статистики випадкової ознаки скупчені біля нуля. Оцінка для квадрата потужності позначена окремою лінією значно правіше."
+ggplot(tab("placebo_runs"), aes(abs(t))) +
+  geom_histogram(binwidth = .2, boundary = 0, fill = muted, color = canvas) +
+  geom_vline(xintercept = placebo$curvature_abs_t, color = accent, linewidth = 1.15) +
+  expand_limits(x = placebo$curvature_abs_t + .34) +
+  annotate("text", x = placebo$curvature_abs_t - .15, y = Inf,
+    label = paste("Квадрат потужності", fmt(placebo$curvature_abs_t, 2)),
+    hjust = 1, vjust = 1.45, color = accent, size = 5) +
+  labs(x = "Абсолютна t-статистика", y = "Кількість симуляцій") +
+  deck_theme()
+```
+
 У `r fmt(100 * placebo$false_signal_rate, 1)`% із `r placebo$repeats` симуляцій довірчий інтервал випадкової ознаки не охопив нуль.
 
 ::: {.notes}
-Я тисячу разів додавав до моделі незалежну випадкову ознаку. У 5,7 відсотка симуляцій її 95% інтервал не охопив нуль. Це ілюстрація того, як часто в цьому конкретному експерименті навіть випадкова ознака виглядала значущою.
+Я тисячу разів додавав до моделі незалежну випадкову ознаку. У 5,7 відсотка симуляцій її 95% інтервал не охопив нуль. Стовпчики показують, які t-статистики давав шум. Для квадрата потужності абсолютне t дорівнювало 7,65, його позначено вертикальною лінією. Це ілюстрація, а не окремий формальний тест кривизни.
+:::
+
+## Додаток. Де історична модель помиляється? {#residuals}
+
+```{r}
+#| fig-width: 11.3
+#| fig-height: 3.95
+#| out-width: "1080px"
+#| fig-alt: "На графіку залишків історичної моделі розкид довкола нуля змінюється. Згладжена лінія піднімається вище нуля на правому краю."
+ggplot(tab("diagnostics")[model == "M3"], aes(fitted, residual)) +
+  geom_hline(yintercept = 0, color = muted, linetype = "dashed", linewidth = .65) +
+  geom_point(color = muted, size = 1.75, alpha = .47) +
+  geom_smooth(method = "loess", formula = y ~ x, se = FALSE, color = accent, linewidth = 1.1) +
+  labs(x = "Міський MPG за моделлю", y = "Залишок, MPG") +
+  deck_theme()
+```
+
+Розкид змінюється. Для частини авто з високим MPG модель дає занизькі оцінки.
+
+::: {.notes}
+Кожна точка показує, на скільки виміряний MPG відрізняється від оцінки моделі з масою, роком і походженням. Вище нуля модель занизила оцінку, нижче завищила. Високі оцінки MPG трапляються рідше, а праворуч згладжена лінія піднімається над нулем. Це підказує, де формулу можна перевірити уважніше.
 :::
